@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Energia Maremotriz</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+/* BACKGROUND */
+
+body{
+
+background:linear-gradient(120deg,#020617,#020617,#0f172a);
+color:white;
+
+}
+
+/* NAVBAR */
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 80px;
+background:rgba(10,20,40,0.6);
+backdrop-filter:blur(10px);
+border-bottom:1px solid rgba(0,150,255,0.2);
+
+}
+
+nav h1{
+color:#38bdf8;
+font-size:20px;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+
+text-decoration:none;
+color:#cbd5f5;
+font-size:14px;
+transition:0.3s;
+
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+
+height:60vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background:radial-gradient(circle,#0f172a,#020617);
+
+}
+
+.hero h2{
+
+font-size:48px;
+color:#38bdf8;
+margin-bottom:10px;
+
+}
+
+.hero p{
+
+font-size:18px;
+max-width:600px;
+color:#94a3b8;
+
+}
+
+/* CONTAINER */
+
+.container{
+
+max-width:1100px;
+margin:auto;
+padding:60px 20px;
+
+}
+
+/* JANELAS */
+
+.window{
+
+background:#020617;
+border-radius:14px;
+margin-bottom:50px;
+border:1px solid rgba(56,189,248,0.2);
+box-shadow:0 10px 40px rgba(0,0,0,0.6);
+
+}
+
+/* BARRA DA JANELA */
+
+.window-bar{
+
+display:flex;
+gap:8px;
+padding:12px;
+background:#020617;
+border-bottom:1px solid rgba(56,189,248,0.2);
+
+}
+
+.circle{
+width:12px;
+height:12px;
+border-radius:50%;
+}
+
+.red{background:#ff5f57;}
+.yellow{background:#febc2e;}
+.green{background:#28c840;}
+
+/* CONTEÚDO */
+
+.window-content{
+
+padding:40px;
+
+}
+
+h3{
+
+font-size:28px;
+margin-bottom:15px;
+color:#38bdf8;
+
+}
+
+p{
+
+font-size:18px;
+line-height:1.7;
+color:#cbd5f5;
+margin-bottom:15px;
+
+}
+
+/* CARDS */
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:20px;
+
+}
+
+.card{
+
+background:#020617;
+padding:25px;
+border-radius:10px;
+border:1px solid rgba(56,189,248,0.2);
+
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+border-color:#38bdf8;
+
+}
+
+/* PESQUISA */
+
+.search{
+
+margin-bottom:40px;
+
+}
+
+.search input{
+
+width:100%;
+padding:14px;
+border-radius:6px;
+border:1px solid rgba(56,189,248,0.3);
+background:#020617;
+color:white;
+
+}
+
+/* GALERIA */
+
+.gallery{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+
+}
+
+.gallery img{
+
+width:100%;
+border-radius:10px;
+border:1px solid rgba(56,189,248,0.3);
+
+}
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+padding:50px;
+color:#64748b;
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:800px){
+
+nav{
+padding:20px;
+}
+
+.hero h2{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>⚡ Maremotriz</h1>
+
+<ul>
+<li><a href="#">Início</a></li>
+<li><a href="#">Usina</a></li>
+<li><a href="#">Funcionamento</a></li>
+<li><a href="#">Energia</a></li>
+<li><a href="#">Galeria</a></li>
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<h2>Energia Maremotriz</h2>
+
+<p>
+Uma fonte de energia renovável baseada no movimento natural das marés dos oceanos.
+Tecnologia limpa, sustentável e com grande potencial para o futuro energético do planeta.
+</p>
+
+</div>
+
+<div class="container">
+
+<div class="search">
+
+<input type="text" placeholder="Pesquisar sobre energia maremotriz...">
+
+</div>
+
+<!-- JANELA 1 -->
+
+<div class="window">
+
+<div class="window-bar">
+<div class="circle red"></div>
+<div class="circle yellow"></div>
+<div class="circle green"></div>
+</div>
+
+<div class="window-content">
+
+<h3>O que é Energia Maremotriz</h3>
+
+<p>
+A energia maremotriz é uma forma de geração de energia renovável que utiliza o movimento das marés para produzir eletricidade. As marés são causadas principalmente pela força gravitacional da Lua e do Sol sobre os oceanos da Terra.
+</p>
+
+<p>
+Quando o nível do mar sobe e desce ao longo do dia, enormes volumes de água se movimentam. Esse movimento possui energia cinética que pode ser capturada por turbinas instaladas em estruturas especiais chamadas usinas maremotrizes.
+</p>
+
+</div>
+
+</div>
+
+<!-- JANELA 2 -->
+
+<div class="window">
+
+<div class="window-bar">
+<div class="circle red"></div>
+<div class="circle yellow"></div>
+<div class="circle green"></div>
+</div>
+
+<div class="window-content">
+
+<h3>Informações sobre as Usinas</h3>
+
+<p>
+As usinas maremotrizes são construídas em regiões costeiras onde a variação das marés é significativa. Elas utilizam sistemas de barragens, turbinas e geradores para transformar o movimento da água do mar em energia elétrica.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h4>Turbinas</h4>
+<p>Capturam o movimento da água e transformam em energia mecânica.</p>
+</div>
+
+<div class="card">
+<h4>Geradores</h4>
+<p>Transformam o movimento das turbinas em eletricidade.</p>
+</div>
+
+<div class="card">
+<h4>Reservatórios</h4>
+<p>Controlam o fluxo da água durante o ciclo das marés.</p>
+</div>
+
+<div class="card">
+<h4>Sistemas de Controle</h4>
+<p>Garantem eficiência e segurança na geração de energia.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- JANELA 3 -->
+
+<div class="window">
+
+<div class="window-bar">
+<div class="circle red"></div>
+<div class="circle yellow"></div>
+<div class="circle green"></div>
+</div>
+
+<div class="window-content">
+
+<h3>Utilização no Brasil e no Mundo</h3>
+
+<p>
+Embora ainda seja pouco utilizada no Brasil, a energia maremotriz apresenta grande potencial em regiões com alta variação de marés, especialmente no norte do país.
+</p>
+
+<p>
+No cenário internacional, países como França, Coreia do Sul, Canadá e Reino Unido já utilizam usinas maremotrizes para gerar energia limpa e sustentável.
+</p>
+
+</div>
+
+</div>
+
+<!-- GALERIA -->
+
+<div class="window">
+
+<div class="window-bar">
+<div class="circle red"></div>
+<div class="circle yellow"></div>
+<div class="circle green"></div>
+</div>
+
+<div class="window-content">
+
+<h3>Galeria de Imagens</h3>
+
+<div class="gallery">
+
+<img src="img/imagem1.jpg">
+<img src="img/imagem2.png">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+Projeto escolar • Energia Maremotriz
+
+</footer>
+
+</body>
+</html>
+
